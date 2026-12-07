@@ -42,7 +42,7 @@ const MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','
 
     loader.progress(50, 'جارٍ تحميل البيانات...');
     const [paymentsRes, studentsRes, workersRes, permitsRes] = await Promise.all([
-      apiGet('/api/payments?limit=500').catch(() => ({ data: [] })),
+      apiGet('/api/payments?limit=5000').catch(() => ({ data: [] })),
       apiGet('/api/students?limit=500').catch(() => ({ data: [] })),
       apiGet('/api/workers?limit=500').catch(() => ({ data: [] })),
       apiGet('/api/permits?limit=500').catch(() => ({ data: [] })),
